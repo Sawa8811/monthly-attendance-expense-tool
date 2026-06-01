@@ -1,0 +1,13 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pdf
+*.pdf.png
+*.xlsx
+*.xlsm
+*.numbers
+*.app/
+debug/
+output/
+settings.json
+~$*

@@ -1,0 +1,11 @@
+{
+  "name": "Your Name",
+  "template_path": "/path/to/traffic-expense-template.xlsx",
+  "output_dir": "/path/to/output-folder",
+  "from_station": "Start Station",
+  "to_station": "Destination Station",
+  "monthly_pass_amount": 9150,
+  "commuter_pass_threshold": 12,
+  "traffic_sheet": "交通費申請",
+  "expense_sheet": "経費申請"
+}
